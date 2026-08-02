@@ -1,0 +1,41 @@
+[
+  {
+    "id": "daily-wardrobe",
+    "name": "日常衣橱",
+    "basePath": "./assets/outfits",
+    "images": [
+      "outfit-01.jpg",
+      "outfit-02.jpg",
+      "outfit-03.jpg",
+      "outfit-04.jpg",
+      "outfit-05.jpg",
+      "outfit-06.jpg",
+      "outfit-07.jpg",
+      "outfit-08.jpg"
+    ],
+    "cuts": {
+      "neck": 78,
+      "hip": 199,
+      "ankle": 393
+    }
+  },
+  {
+    "id": "new-season",
+    "name": "新季穿搭",
+    "basePath": "./assets/journals/journal-02",
+    "images": [
+      "outfit-01.jpg",
+      "outfit-02.jpg",
+      "outfit-03.jpg",
+      "outfit-04.jpg",
+      "outfit-05.jpg",
+      "outfit-06.jpg",
+      "outfit-07.jpg"
+    ],
+    "cuts": {
+      "neck": 129,
+      "hip": 259,
+      "ankle": 422
+    }
+  }
+]

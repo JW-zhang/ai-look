@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>衣橱拼页 · 电子手帐</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">MY PAPER WARDROBE</p>
+          <h1>衣橱拼页</h1>
+        </div>
+        <button class="sound-toggle" id="soundToggle" type="button" aria-label="切换翻页声音" aria-pressed="true">
+          <span aria-hidden="true">♪</span>
+        </button>
+      </header>
+
+      <nav class="journal-switcher" id="journalSwitcher" aria-label="选择手帐"></nav>
+
+      <section class="notebook" aria-label="可自由搭配的穿搭手帐">
+        <div class="binding" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+
+        <div class="paper">
+          <div class="paper-heading">
+            <span>LOOK BOOK</span>
+            <strong id="matchLabel">今日搭配 · 01</strong>
+            <span>AUG.</span>
+          </div>
+
+          <div class="portrait-stage" id="portraitStage">
+            <div class="segment segment-head" data-part="0" role="button" tabindex="0" aria-label="翻动头部页">
+              <span class="turn-book" aria-hidden="true"></span>
+              <span class="part-tag">HAIR</span>
+            </div>
+            <div class="paper-seam seam-0" aria-hidden="true"></div>
+
+            <div class="segment segment-top" data-part="1" role="button" tabindex="0" aria-label="翻动上身页">
+              <span class="turn-book" aria-hidden="true"></span>
+              <span class="part-tag">TOP</span>
+            </div>
+            <div class="paper-seam seam-1" aria-hidden="true"></div>
+
+            <div class="segment segment-bottom" data-part="2" role="button" tabindex="0" aria-label="翻动下身页">
+              <span class="turn-book" aria-hidden="true"></span>
+              <span class="part-tag">BOTTOM</span>
+            </div>
+            <div class="paper-seam seam-2" aria-hidden="true"></div>
+
+            <div class="segment segment-feet" data-part="3" role="button" tabindex="0" aria-label="翻动鞋履页">
+              <span class="turn-book" aria-hidden="true"></span>
+              <span class="part-tag">SHOES</span>
+            </div>
+          </div>
+
+          <p class="gesture-tip"><span>←</span> 点击页角或拖动纸张翻页 <span>→</span></p>
+
+          <div class="look-dots" id="lookDots" aria-label="当前各部分页码"></div>
+
+          <div class="action-row">
+            <button class="action-button secondary" id="resetButton" type="button">
+              <span aria-hidden="true">↺</span> 归位
+            </button>
+            <button class="action-button primary" id="mixButton" type="button">
+              <span aria-hidden="true">✦</span> 随心搭
+            </button>
+          </div>
+
+          <div class="tape tape-left" aria-hidden="true"></div>
+          <div class="tape tape-right" aria-hidden="true"></div>
+          <div class="doodle doodle-star" aria-hidden="true">✦</div>
+          <div class="doodle doodle-heart" aria-hidden="true">♡</div>
+        </div>
+      </section>
+
+      <footer>
+        <span id="lookCountLabel">8 LOOKS</span>
+        <span>·</span>
+        <span>MAKE IT YOURS</span>
+      </footer>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/3/turn.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
