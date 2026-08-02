@@ -41,7 +41,7 @@
   },
   {
     "id": "customer-review",
-    "name": "客户测评",
+    "name": "本人测评",
     "basePath": "./assets/journals/customer-review/aligned",
     "images": [
       "outfit-02.jpg",
