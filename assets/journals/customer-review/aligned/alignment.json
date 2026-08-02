@@ -1,49 +1,48 @@
 {
-  "method": "segmentation-bounds-and-hip-center",
+  "method": "shoulder-ankle-scale-and-torso-center",
   "background": "original",
-  "scaleRatio": 0.8,
   "displaySize": [
     300,
     500
   ],
   "target": {
-    "centerX": 150,
-    "personTop": 84,
-    "personBottom": 436
+    "centerX": 148.65,
+    "shoulderY": 143.92,
+    "ankleY": 421.84
   },
   "cuts": {
-    "chin": 130,
-    "waist": 230,
-    "trouserHem": 406
+    "chin": 114,
+    "waist": 229,
+    "trouserHem": 432
   },
   "transforms": [
     {
       "source": "IMG_8760.jpg",
       "file": "outfit-01.jpg",
-      "scale": 0.351883,
-      "translateX": -283.5,
-      "translateY": -561.2
+      "scale": 0.416888,
+      "translateX": -414.36,
+      "translateY": -804.4
     },
     {
       "source": "IMG_8740.jpg",
       "file": "outfit-02.jpg",
-      "scale": 0.311413,
-      "translateX": -215.21,
-      "translateY": -467.67
+      "scale": 0.358554,
+      "translateX": -311.86,
+      "translateY": -637.72
     },
     {
       "source": "IMG_8747.jpg",
       "file": "outfit-03.jpg",
-      "scale": 0.312149,
-      "translateX": -196.19,
-      "translateY": -473.75
+      "scale": 0.377018,
+      "translateX": -322.65,
+      "translateY": -701.28
     },
     {
       "source": "IMG_8722.jpg",
       "file": "outfit-04.jpg",
-      "scale": 0.315601,
-      "translateX": -288.53,
-      "translateY": -488.08
+      "scale": 0.353299,
+      "translateX": -372.18,
+      "translateY": -630.18
     }
   ]
 }
