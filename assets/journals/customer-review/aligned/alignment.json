@@ -1,0 +1,47 @@
+{
+  "method": "segmentation-bounds-and-torso-center",
+  "displaySize": [
+    300,
+    500
+  ],
+  "target": {
+    "centerX": 150,
+    "personTop": 40,
+    "personBottom": 480
+  },
+  "cuts": {
+    "chin": 98,
+    "waist": 222,
+    "trouserHem": 443
+  },
+  "transforms": [
+    {
+      "source": "IMG_8760.jpg",
+      "file": "outfit-01.jpg",
+      "scale": 0.439853,
+      "translateX": -457.7,
+      "translateY": -896.5
+    },
+    {
+      "source": "IMG_8740.jpg",
+      "file": "outfit-02.jpg",
+      "scale": 0.389266,
+      "translateX": -372.72,
+      "translateY": -779.59
+    },
+    {
+      "source": "IMG_8747.jpg",
+      "file": "outfit-03.jpg",
+      "scale": 0.390186,
+      "translateX": -345.45,
+      "translateY": -787.18
+    },
+    {
+      "source": "IMG_8722.jpg",
+      "file": "outfit-04.jpg",
+      "scale": 0.394501,
+      "translateX": -463.55,
+      "translateY": -805.1
+    }
+  ]
+}

@@ -38,5 +38,21 @@
       "hip": 228,
       "ankle": 432
     }
+  },
+  {
+    "id": "customer-review",
+    "name": "客户测评",
+    "basePath": "./assets/journals/customer-review/aligned",
+    "images": [
+      "outfit-01.jpg",
+      "outfit-02.jpg",
+      "outfit-03.jpg",
+      "outfit-04.jpg"
+    ],
+    "cuts": {
+      "neck": 98,
+      "hip": 222,
+      "ankle": 443
+    }
   }
 ]
