@@ -22,6 +22,7 @@
   {
     "id": "new-season",
     "name": "新季穿搭",
+    "default": true,
     "basePath": "./assets/journals/journal-02",
     "images": [
       "outfit-01.jpg",
@@ -33,9 +34,9 @@
       "outfit-07.jpg"
     ],
     "cuts": {
-      "neck": 129,
-      "hip": 259,
-      "ankle": 422
+      "neck": 112,
+      "hip": 220,
+      "ankle": 420
     }
   }
 ]

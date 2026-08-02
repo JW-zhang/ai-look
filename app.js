@@ -274,7 +274,8 @@ async function bootstrap() {
   });
 
   installInteractions();
-  switchJournal(0);
+  const defaultJournalIndex = journals.findIndex((journal) => journal.default);
+  switchJournal(defaultJournalIndex >= 0 ? defaultJournalIndex : 0);
 }
 
 bootstrap().catch((error) => {
