@@ -27,6 +27,7 @@ jobs:
           mkdir /tmp/ai-look-pages
           cp index.html app.js styles.css .nojekyll /tmp/ai-look-pages/
           cp -R assets /tmp/ai-look-pages/
+          cp -R pitch /tmp/ai-look-pages/
           cd /tmp/ai-look-pages
           git init
           git checkout -b gh-pages
