@@ -1,9 +1,15 @@
 :root {
   color-scheme: light;
-  --ink: #413a35;
-  --muted: #8b7e72;
+  --ink: #261b38;
+  --muted: #756d86;
   --paper: #ffffff;
-  --rose: #c96f6c;
+  --pink: #ff3f9b;
+  --orange: #ff7a00;
+  --yellow: #ffdd25;
+  --blue: #4b50ff;
+  --mint: #3ed6a0;
+  --purple: #9a52ff;
+  --rose: var(--pink);
   --cream: #ffffff;
   --page-width: min(88vw, 374px);
   --figure-width: 300px;
@@ -14,7 +20,7 @@
   --offset-neck: -78px;
   --offset-hip: -199px;
   --offset-ankle: -393px;
-  font-family: "Avenir Next", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-family: "Avenir Next", "Futura", "PingFang SC", "Hiragino Sans GB", sans-serif;
 }
 
 * {
@@ -55,35 +61,46 @@ button {
 }
 
 .eyebrow {
-  margin: 0 0 1px;
-  color: var(--rose);
-  font: 700 9px/1.2 "Courier New", monospace;
-  letter-spacing: .17em;
+  display: inline-block;
+  margin: 0 0 3px;
+  padding: 3px 7px 2px;
+  color: #ffffff;
+  border-radius: 3px 8px 4px 7px;
+  background: var(--blue);
+  box-shadow: 3px 3px 0 var(--yellow);
+  font: 900 9px/1.2 "Arial Black", "Avenir Next", sans-serif;
+  letter-spacing: .22em;
+  transform: rotate(-1.5deg);
 }
 
 h1 {
   margin: 0;
-  font-family: "Kaiti SC", "STKaiti", serif;
-  font-size: 28px;
-  font-weight: 800;
-  letter-spacing: .05em;
-  transform: rotate(-1deg);
+  color: var(--ink);
+  font-family: "Arial Black", "Avenir Next", "PingFang SC", sans-serif;
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: -.04em;
+  text-shadow: 2px 2px 0 rgba(255,221,37,.78);
+  transform: rotate(-.6deg);
 }
 
 .sound-toggle {
   width: 39px;
   height: 39px;
   padding: 0;
-  border: 1px solid rgba(70,57,48,.28);
+  border: 2px solid var(--ink);
   border-radius: 50% 48% 53% 47%;
-  background: #ffffff;
-  box-shadow: 2px 3px 0 rgba(81,65,52,.14), inset 0 1px rgba(255,255,255,.8);
+  background: var(--yellow);
+  box-shadow: 3px 4px 0 var(--blue), inset 0 1px rgba(255,255,255,.65);
   font-size: 18px;
+  font-weight: 900;
   cursor: pointer;
 }
 
 .sound-toggle[aria-pressed="false"] {
-  color: #a99c90;
+  color: #81798e;
+  background: #eeeaf5;
+  box-shadow: 2px 3px 0 #bbb4c8;
   text-decoration: line-through;
 }
 
@@ -101,20 +118,28 @@ h1 {
 
 .journal-tab {
   flex: 0 0 auto;
-  padding: 7px 12px;
-  border: 1px solid rgba(75,59,48,.24);
+  padding: 8px 13px;
+  border: 1.5px solid var(--ink);
   border-radius: 14px 12px 15px 11px;
-  background: #ffffff;
-  box-shadow: 1px 2px 0 rgba(69,53,43,.1);
-  color: #8c7f74;
+  background: #fff4a8;
+  box-shadow: 2px 3px 0 rgba(38,27,56,.18);
+  color: var(--ink);
   font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .03em;
   cursor: pointer;
 }
 
+.journal-tab:nth-child(even) {
+  background: #c9f8e7;
+}
+
 .journal-tab.active {
-  color: #fffaf2;
-  border-color: #9e5552;
-  background: #bd6865;
+  color: #ffffff;
+  border-color: var(--ink);
+  background: linear-gradient(120deg, var(--pink), var(--orange));
+  box-shadow: 3px 4px 0 var(--blue);
+  transform: translateY(-1px) rotate(-1deg);
 }
 
 .notebook {
@@ -128,14 +153,14 @@ h1 {
   position: relative;
   min-height: 708px;
   padding: 22px 19px 18px 29px;
-  border: 1px solid rgba(95,74,57,.25);
+  border: 1.5px solid rgba(75,54,112,.34);
   border-radius: 6px 13px 12px 7px / 8px 10px 15px 8px;
   background: var(--paper);
   box-shadow:
-    3px 3px 0 #f4f4f2,
-    7px 8px 0 rgba(70,60,52,.06),
-    13px 18px 25px rgba(73,55,40,.18),
-    inset -7px 0 14px rgba(109,86,65,.04);
+    3px 3px 0 #fff1a8,
+    7px 8px 0 rgba(75,80,255,.1),
+    13px 18px 25px rgba(63,40,95,.18),
+    inset -7px 0 14px rgba(154,82,255,.04);
 }
 
 .paper::after {
@@ -164,11 +189,15 @@ h1 {
   display: block;
   width: 32px;
   height: 9px;
-  border: 2px solid #7a6857;
+  border: 2px solid var(--ink);
   border-radius: 50%;
-  background: linear-gradient(#d5c6b2, #786958 48%, #e9dece 54%, #8a7967);
-  box-shadow: 1px 2px 2px rgba(59,44,35,.25);
+  background: linear-gradient(#8c8fff, var(--blue) 48%, #ffffff 54%, var(--purple));
+  box-shadow: 2px 2px 0 rgba(38,27,56,.22);
   transform: rotate(-3deg);
+}
+
+.binding i:nth-child(even) {
+  background: linear-gradient(#ff9ac9, var(--pink) 48%, #ffffff 54%, var(--orange));
 }
 
 .paper-heading {
@@ -178,17 +207,19 @@ h1 {
   align-items: flex-end;
   justify-content: space-between;
   height: 30px;
-  color: #9c8b7d;
-  font: 700 8px/1 "Courier New", monospace;
-  letter-spacing: .08em;
+  color: var(--blue);
+  font: 900 8px/1 "Avenir Next", "Futura", sans-serif;
+  letter-spacing: .14em;
 }
 
 .paper-heading strong {
-  color: var(--ink);
-  font-family: "Kaiti SC", "STKaiti", serif;
-  font-size: 16px;
-  letter-spacing: .08em;
-  transform: rotate(-1deg);
+  color: var(--pink);
+  font-family: "Arial Black", "Avenir Next", "PingFang SC", sans-serif;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: -.02em;
+  text-shadow: 1px 1px 0 #ffe45d;
+  transform: rotate(-.5deg);
 }
 
 .portrait-stage {
@@ -215,7 +246,7 @@ h1 {
 }
 
 .segment:focus-visible {
-  box-shadow: inset 0 0 0 2px rgba(201,111,108,.65);
+  box-shadow: inset 0 0 0 2px rgba(75,80,255,.7);
 }
 
 .segment-head {
@@ -323,10 +354,10 @@ h1 {
   right: 4px;
   top: 50%;
   padding: 3px 5px;
-  color: rgba(75,63,53,.45);
-  background: rgba(255,250,239,.72);
-  border-radius: 2px;
-  font: 700 7px/1 "Courier New", monospace;
+  color: #ffffff;
+  background: rgba(75,80,255,.82);
+  border-radius: 5px;
+  font: 900 7px/1 "Avenir Next", sans-serif;
   letter-spacing: .12em;
   opacity: 0;
   transform: translateY(-50%) rotate(-2deg);
@@ -380,16 +411,18 @@ h1 {
 
 .gesture-tip {
   margin: 4px 0 6px;
-  color: #9c8d80;
+  color: var(--muted);
   text-align: center;
   font-size: 10px;
-  letter-spacing: .04em;
+  font-weight: 700;
+  letter-spacing: .05em;
 }
 
 .gesture-tip span {
   display: inline-block;
   margin: 0 5px;
-  color: var(--rose);
+  color: var(--orange);
+  font-weight: 900;
 }
 
 .look-dots {
@@ -402,12 +435,12 @@ h1 {
 .look-dot {
   width: 23px;
   height: 17px;
-  border: 1px solid rgba(68,56,48,.35);
+  border: 1.5px solid var(--ink);
   border-radius: 50% 48% 52% 44%;
   background: var(--dot-color);
-  box-shadow: 1px 2px 0 rgba(69,55,45,.13), inset 0 1px rgba(255,255,255,.45);
-  color: rgba(45,38,34,.72);
-  font: 700 8px/15px "Courier New", monospace;
+  box-shadow: 2px 2px 0 rgba(38,27,56,.18), inset 0 1px rgba(255,255,255,.5);
+  color: var(--ink);
+  font: 900 8px/14px "Avenir Next", sans-serif;
   text-align: center;
   transform: rotate(var(--tilt));
   transition: background .25s, transform .25s;
@@ -421,11 +454,12 @@ h1 {
 
 .action-button {
   height: 42px;
-  border: 1px solid rgba(75,59,48,.36);
+  border: 1.5px solid var(--ink);
   border-radius: 7px 9px 6px 10px / 9px 6px 10px 7px;
-  box-shadow: 2px 3px 0 rgba(69,53,43,.18), inset 0 1px rgba(255,255,255,.45);
-  font-weight: 700;
-  letter-spacing: .08em;
+  box-shadow: 3px 4px 0 rgba(38,27,56,.2), inset 0 1px rgba(255,255,255,.45);
+  font-family: "Arial Black", "Avenir Next", "PingFang SC", sans-serif;
+  font-weight: 900;
+  letter-spacing: .04em;
   cursor: pointer;
   transition: transform .15s, box-shadow .15s;
 }
@@ -436,14 +470,15 @@ h1 {
 }
 
 .action-button.secondary {
-  background: #ffffff;
+  color: var(--ink);
+  background: linear-gradient(120deg, var(--yellow), #b9ed52);
 }
 
 .action-button.primary {
-  color: #fffaf2;
-  border-color: #9e5552;
-  background: #bd6865;
-  text-shadow: 0 1px rgba(75,39,38,.25);
+  color: #ffffff;
+  border-color: var(--ink);
+  background: linear-gradient(120deg, var(--pink), var(--orange));
+  text-shadow: 0 1px rgba(79,24,69,.3);
 }
 
 .tape {
@@ -453,9 +488,9 @@ h1 {
   height: 19px;
   pointer-events: none;
   opacity: .7;
-  background: rgba(213,185,139,.54);
-  border-left: 1px dashed rgba(112,86,61,.18);
-  border-right: 1px dashed rgba(112,86,61,.18);
+  background: rgba(255,221,37,.58);
+  border-left: 1px dashed rgba(75,80,255,.3);
+  border-right: 1px dashed rgba(75,80,255,.3);
   box-shadow: inset 0 0 8px rgba(255,255,255,.36);
 }
 
@@ -469,13 +504,14 @@ h1 {
   top: 58px;
   right: -8px;
   transform: rotate(38deg);
+  background: rgba(62,214,160,.52);
 }
 
 .doodle {
   position: absolute;
   z-index: 1;
-  color: rgba(190,101,99,.55);
-  font-family: "Kaiti SC", serif;
+  color: rgba(255,63,155,.68);
+  font-family: "Arial Black", "Avenir Next", sans-serif;
   pointer-events: none;
 }
 
@@ -491,6 +527,7 @@ h1 {
   left: 11px;
   font-size: 22px;
   transform: rotate(-12deg);
+  color: rgba(75,80,255,.65);
 }
 
 footer {
@@ -498,9 +535,9 @@ footer {
   justify-content: center;
   gap: 8px;
   margin-top: 15px;
-  color: rgba(75,62,52,.54);
-  font: 700 9px/1 "Courier New", monospace;
-  letter-spacing: .14em;
+  color: var(--blue);
+  font: 900 9px/1 "Avenir Next", "Futura", sans-serif;
+  letter-spacing: .18em;
 }
 
 @media (max-height: 780px) {

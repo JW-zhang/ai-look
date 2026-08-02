@@ -1,4 +1,4 @@
-const PALETTE = ["#b96d6b", "#658a78", "#566e94", "#a57b4c", "#8f6e9d", "#b48066", "#728a9b", "#92786a"];
+const PALETTE = ["#ff3f9b", "#ff7a00", "#ffdd25", "#4b50ff", "#3ed6a0", "#9a52ff", "#ff6b5f", "#56c7ff"];
 const segments = [...document.querySelectorAll(".segment")];
 const seams = [...document.querySelectorAll(".paper-seam")];
 const dots = document.querySelector("#lookDots");
