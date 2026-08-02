@@ -1,0 +1,57 @@
+{
+  "method": "shoulder-ankle-scale-and-torso-center",
+  "displaySize": [
+    300,
+    500
+  ],
+  "target": {
+    "centerX": 148.65,
+    "shoulderY": 143.92,
+    "hipY": 258.45,
+    "ankleY": 421.84
+  },
+  "transforms": [
+    {
+      "file": "outfit-01.jpg",
+      "scale": 0.979871,
+      "translateX": -2.57,
+      "translateY": 3.68
+    },
+    {
+      "file": "outfit-02.jpg",
+      "scale": 0.99798,
+      "translateX": 0.3,
+      "translateY": 0.85
+    },
+    {
+      "file": "outfit-03.jpg",
+      "scale": 1.021846,
+      "translateX": 1.06,
+      "translateY": -5.71
+    },
+    {
+      "file": "outfit-04.jpg",
+      "scale": 0.980754,
+      "translateX": -3.35,
+      "translateY": 0.28
+    },
+    {
+      "file": "outfit-05.jpg",
+      "scale": 1.009875,
+      "translateX": -14.21,
+      "translateY": 3.94
+    },
+    {
+      "file": "outfit-06.jpg",
+      "scale": 1.021629,
+      "translateX": 6.17,
+      "translateY": -3.11
+    },
+    {
+      "file": "outfit-07.jpg",
+      "scale": 0.983501,
+      "translateX": 4.49,
+      "translateY": -1.54
+    }
+  ]
+}
