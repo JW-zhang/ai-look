@@ -23,7 +23,7 @@
     "id": "new-season",
     "name": "新季穿搭",
     "default": true,
-    "basePath": "./assets/journals/journal-02",
+    "basePath": "./assets/journals/journal-02/aligned",
     "images": [
       "outfit-01.jpg",
       "outfit-02.jpg",
